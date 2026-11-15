@@ -6,3 +6,6 @@ __pycache__/
 .ruff_cache/
 .mypy_cache/
 *.egg-info/
+
+# AI prompt log of the retrofit run (the repository is public)
+/docs/ai-prompts/session-002/

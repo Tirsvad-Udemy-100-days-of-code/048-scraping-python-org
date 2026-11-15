@@ -1,17 +1,13 @@
-**English** | [Dansk](Home-da) | [Bahasa Malaysia](Home-ms)
+**Scraping python.org wiki**
 
 - [Home](Home)
+- [Getting Started](Getting-Started)
 - [Lecture steps](Lecture-Steps)
 - [Modernisation](Modernisation)
+- [Project Documents](Project-Documents)
 
-**Dansk**
+**Languages**
 
-- [Hjem](Home-da)
-- [Lektionens trin](Lecture-Steps-da)
-- [Modernisering](Modernisation-da)
-
-**Bahasa Malaysia**
-
-- [Utama](Home-ms)
-- [Langkah pelajaran](Lecture-Steps-ms)
-- [Pemodenan](Modernisation-ms)
+- English: [Home](Home)
+- Dansk: [Hjem](Home-da)
+- Bahasa Melayu: [Utama](Home-ms)

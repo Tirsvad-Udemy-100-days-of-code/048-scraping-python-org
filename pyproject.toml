@@ -7,7 +7,15 @@ name = "scraping-python-org"
 version = "0.1.0"
 description = "Scrape the upcoming events from python.org with Selenium."
 requires-python = ">=3.12"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE"]
+authors = [{ name = "Jens Tirsvad Nielsen" }]
 dependencies = ["selenium>=4.25"]
+
+[project.urls]
+Repository = "https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/048-scraping-python-org"
+Documentation = "https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/048-scraping-python-org/wiki"
+"Issue tracker" = "https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/048-scraping-python-org/issues"
 
 [dependency-groups]
 dev = ["pytest>=8.3", "ruff>=0.8", "mypy>=1.13"]
