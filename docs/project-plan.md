@@ -11,7 +11,7 @@
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
-| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S02 | Initial version; accepted with the Go verdict of the review record (autonomous, not independent) | pending |
+| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S02 | Initial version; accepted with the Go verdict of the review record (autonomous, not independent) | [c972218] |
 
 ---
 
@@ -77,3 +77,4 @@ A No-Go on [MIL-001] moves the end date: S01 decides the new date; no later gate
 [SA-001]: ./stakeholder-analysis.md
 [MIL-001]: ./milestones/mil-001-baseline.md
 [milestone-564]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/048-scraping-python-org/milestone/564
+[c972218]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/048-scraping-python-org/commit/c97221892e6325cb6959d1311434833ffee9bb9c

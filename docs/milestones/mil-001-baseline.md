@@ -11,7 +11,7 @@
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
-| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S02 | Initial version; accepted with the Go verdict of the review record (autonomous, not independent) | pending |
+| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S02 | Initial version; accepted with the Go verdict of the review record (autonomous, not independent) | [c972218] |
 
 ---
 
@@ -73,3 +73,4 @@ A merged pull request that holds: the accepted Business Case, Stakeholder Analys
 ---
 
 [BC-001]: ../business-case.md
+[c972218]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/048-scraping-python-org/commit/c97221892e6325cb6959d1311434833ffee9bb9c
