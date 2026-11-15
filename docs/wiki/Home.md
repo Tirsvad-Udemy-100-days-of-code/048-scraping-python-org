@@ -1,4 +1,4 @@
-**English** | [Dansk](Home-da) | [Bahasa Malaysia](Home-ms)
+**English** · [Dansk](Home-da) · [Bahasa Melayu](Home-ms)
 
 # Day 48 - Scraping python.org with Selenium
 
@@ -13,6 +13,8 @@ In this lecture we use Selenium to read the five upcoming events from
 
 - [Lecture steps](Lecture-Steps): the four steps, each with a screenshot and what you gain from it.
 - [Modernisation](Modernisation): what changed from the original solution and why.
+- [Getting Started](Getting-Started): requirements, setup, run and tests.
+- [Project Documents](Project-Documents): the documents of the project.
 
 ## What you gain in this lecture
 

@@ -58,7 +58,7 @@ What each step teaches is in the [wiki](docs/wiki/Home.md).
 
 ## 📋 Requirements
 
-- Python 3.11 or newer (developed on 3.13).
+- Python 3.12 or newer (developed on 3.13).
 - Google Chrome. Selenium Manager downloads a matching driver by itself.
 
 ## 🛠️ Setup
@@ -66,7 +66,7 @@ What each step teaches is in the [wiki](docs/wiki/Home.md).
 ```bash
 python -m venv .venv
 source .venv/Scripts/activate   # Windows Git Bash; on Linux/macOS: .venv/bin/activate
-pip install -e ".[dev]"
+pip install -e . --group dev
 ```
 
 ## ▶️ Run
@@ -92,7 +92,7 @@ The `browser` test starts headless Chrome on a saved HTML page; skip it with
 
 ## 📄 License
 
-See [LICENSE](./LICENSE).
+[GNU Affero General Public License v3.0 only (AGPL-3.0-only)][license]. See [LICENSE][license].
 
 ## 🔗 Links
 
@@ -100,21 +100,33 @@ See [LICENSE](./LICENSE).
 - [Documentation][documentation]
 - [Issue tracker][issues]
 
+More in the wiki, in three languages:
+[English](https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/048-scraping-python-org/wiki/Home) ·
+[Dansk](https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/048-scraping-python-org/wiki/Home-da) ·
+[Bahasa Melayu](https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/048-scraping-python-org/wiki/Home-ms).
+
 ## 📎 Appendix: Project documents
+
+The documents a newcomer needs, in reading order.
 
 | Document | What it tells you |
 | --- | --- |
-| [AGENTS.md][agents] | The rules AI agents follow in this repository |
-| [Artifact registry][registry] | The PO language and where artifacts live |
-| [Framework README][framework-readme] | The framework this project uses |
-| [Framework changelog][framework-changelog] | What changed in each framework release |
+| [Business Case][BC-001] | Why the project exists, its scope and success criteria |
+| [Stakeholder Analysis][SA-001] | Who is involved; the stakeholder IDs used for owners and reviewers |
+| [Project Plan][PP-001] | The gateways and their schedule |
+| [Milestones][milestones] | One document per gateway: Go/No-Go criteria and tasks |
+| [Artifact registry][registry] | Where each artifact type lives, the next version, the PO language and domain |
+| [Traceability matrix][TM-001] | How the artifacts link and when each was last reviewed |
 
 ---
 
-[repository]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/048-scrapping-python-org
-[documentation]: ./docs/wiki/Home.md
-[issues]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/048-scrapping-python-org/issues
-[agents]: ./AGENTS.md
+[repository]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/048-scraping-python-org
+[documentation]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/048-scraping-python-org/wiki
+[issues]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/048-scraping-python-org/issues
+[license]: ./LICENSE
+[BC-001]: ./docs/business-case.md
+[SA-001]: ./docs/stakeholder-analysis.md
+[PP-001]: ./docs/project-plan.md
+[milestones]: ./docs/milestones/
 [registry]: ./docs/artifact-registry.md
-[framework-readme]: ./framework/README.md
-[framework-changelog]: ./framework/CHANGELOG.md
+[TM-001]: ./docs/sqa/traceability-matrix.md

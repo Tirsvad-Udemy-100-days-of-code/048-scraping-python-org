@@ -1,4 +1,4 @@
-[English](Home) | [Dansk](Home-da) | **Bahasa Malaysia**
+[English](Home) · [Dansk](Home-da) · **Bahasa Melayu**
 
 # Hari 48 - Mengikis python.org dengan Selenium
 
@@ -14,6 +14,8 @@ datang di [python.org](https://www.python.org/) dan menyusunnya dalam kamus
 
 - [Langkah pelajaran](Lecture-Steps-ms): empat langkah, setiap satu dengan tangkapan skrin dan apa yang anda peroleh.
 - [Pemodenan](Modernisation-ms): apa yang berubah daripada penyelesaian asal dan sebabnya.
+- [Bermula](Getting-Started-ms): keperluan, persediaan, larian dan ujian.
+- [Dokumen Projek](Project-Documents-ms): dokumen projek.
 
 ## Apa yang anda peroleh daripada pelajaran ini
 
