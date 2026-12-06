@@ -1,0 +1,2 @@
+A Selenium test needs Chrome, which the shared runner does not have.
+The scoped CI job python-tests (MIL-030 of TirSystem/git-workflows) skips a repository with this file; delete it to run the tests there.
